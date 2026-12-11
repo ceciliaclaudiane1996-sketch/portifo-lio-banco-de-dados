@@ -1,1 +1,10 @@
+CREATE DATABASE IF NOT EXISTS loja;
 
+USE loja;
+
+CREATE TABLE IF NOT EXISTS clientes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(60),
+    email VARCHAR(100),
+    cidade VARCHAR(30)
+);
